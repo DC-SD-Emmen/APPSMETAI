@@ -52,6 +52,7 @@ class AuthController extends Controller
         return response()->json([
             'user' => $gebruiker,
             'token' => $gebruiker->createToken($this->apparaat($request))->plainTextToken,
+            test
         ]);
     }
 
